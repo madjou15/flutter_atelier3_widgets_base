@@ -10,10 +10,10 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return  MaterialApp(
-      title:"widgets de base ",
+      title:"klv-consulting",
       home: Scaffold(
         appBar: AppBar(
-          title:  Text('Atelier 2'),
+          title:  Text('Welcome KLV-Consulting'),
           centerTitle: true,
           backgroundColor: Colors.blueAccent,
         ),
@@ -23,21 +23,21 @@ class MainApp extends StatelessWidget {
             children: [
               SizedBox(height: 20),
               Text(
-                'Bienvenue dans cet atelier!'
+                'workplace!'
                 ,style: TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,
-                  color: Colors.blueAccent
+                  color: Colors.green
                 ),
               ),
               SizedBox(height: 20),
               Image.network(
-                'https://picsum.photos/200',
+                'https://images.unsplash.com/photo-1507525428034-b723cf961d3e',
                 width:200,
                 ),
                 SizedBox(height:20),
                 Text(
-                   'Découvrez comment contruire une interface simple et élegante',
+                   'we are here for you  ',
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize:16),
                   ),
